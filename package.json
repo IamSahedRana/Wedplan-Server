@@ -1,12 +1,12 @@
 {
   "name": "wedplan-server",
   "version": "1.0.0",
-  "description": "WedPlan API — Express + MongoDB",
+  "description": "WedPlan API \u2014 Express + MongoDB",
   "type": "module",
   "main": "api/index.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js",
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
     "seed:services": "node scripts/seed-services.js",
     "seed:pro": "node scripts/migrate-pro-vendor.mjs"
   },
